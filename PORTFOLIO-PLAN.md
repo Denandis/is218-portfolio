@@ -2,8 +2,8 @@
 
 **Author:** Nandish Desai — IS218, Building Web Applications (Fall 2026)
 **Stage:** Plan review (research + decisions). No finished website is due at this stage.
-**Career research site:** _add your published Pages URL here_
-**Repository:** _add this repo's URL here_
+**Career research site:** https://denandis.github.io/is218-portfolio/
+**Repository:** https://github.com/denandis/is218-portfolio
 **Creative-project research site (cross-link):** https://denandis.github.io/is218-creative-project/
 
 ---
@@ -91,17 +91,44 @@ All three opened and checked **Nov 23, 2026**. Postings expire — these are sna
 
 This is a small static website, so the plan stays light on purpose.
 
-- **Information architecture (pages/sections):** Home/hero → The 3 roles (evidence) → Compare directions → Eligibility & gaps → Two layouts → User stories → Sources. A separate portfolio home will add: About me, Projects (links to my GitHub repos, including the "Streak" app), and Contact (GitHub + LinkedIn).
-- **Reusable components:** top nav, a repeatable "role card," a "source citation" block, and a footer that cross-links my two research sites. Build once, reuse on every page.
-- **Accessibility:** semantic headings (one H1, ordered H2s), high-contrast text, descriptive link text, alt text on any images, and keyboard-reachable links.
-- **Mobile layout:** single-column stacking; the grids collapse to one column and the nav wraps on small screens (already handled with CSS media queries).
-- **Checks:** links resolve (**planned** — run a link check), site deploys on GitHub Pages (**observed** once live), renders on a phone (**planned** — test on my phone), HTML is valid (**planned**).
-- **What I deliberately do NOT need (and why):** no database (content is static text), no backend server (GitHub Pages serves static files), no user accounts (nobody logs in), and no design patterns (a few HTML pages don't need them). Adding any of these would be complexity for show, not for the reader.
+**Information architecture (pages/sections).** Home/hero → The 3 roles (evidence) → Compare directions → Eligibility & gaps → Two layouts → User stories → Sources. A separate portfolio home will add: About me, Projects (links to my GitHub repos, including the "Streak" app), and Contact (GitHub + LinkedIn).
+
+**Where the job-posting data lives (data diagram).** There's no database — the posting data is static content *inside the page*, so the "data" is just the three postings and their source links. This diagram shows the flow:
+
+```
+  Real employer pages              My repo (static)                  The reader
+ (Palantir / Apple / Optum)   ┌──────────────────────────┐
+   job postings  ───────────► │ index.html               │
+   checked Nov 23, 2026       │   └ "3 roles" table:      │ ──renders──►  Field Guide page
+                              │      role · pay · skills  │               (the 3-roles section)
+                              │      + Source URL  ───────┼──links out──►  back to the live
+                              └──────────────────────────┘                employer posting
+```
+
+Each row of the table **is** the stored data, and its Source link points back to the original posting. (If I later move the postings into a `postings.json` file, the table would read from that file instead — a future option, not needed now.)
+
+**First build (my first slice).** Build **one small "Builder"-style page** — a single dark, project-forward page — and **link it to one source** from the Field Guide (for example, the Optum healthcare-AI posting). This proves the two layouts can coexist and cross-link before I build anything bigger.
+
+**Reusable components:** top nav, a repeatable "role card," a "source citation" block, and a footer that cross-links my two research sites. Build once, reuse on every page.
+
+**Accessibility:** semantic headings (one H1, ordered H2s), high-contrast text, descriptive link text, alt text on any images, and keyboard-reachable links.
+
+**Mobile layout:** single-column stacking; the grids collapse to one column and the nav wraps on small screens (already handled with CSS media queries).
+
+**Checks — including how I test a broken link.**
+- *Links resolve* (**planned**). **Example — testing a broken link:** I click (or run a link-checker over) every Source link; a good link opens the real posting, a broken one returns "404 / page not found." Concrete test case: temporarily point one Source at `.../this-does-not-exist`, run the check, confirm it's flagged as broken, then fix it back. Tool: an online link checker (e.g. the W3C Link Checker) or a short script that requests each `href` and reports any non-200 response.
+- *Renders on a phone* (**planned** — open the live page on my phone).
+- *HTML is valid* (**planned** — run the W3C HTML validator).
+- *Deploys on GitHub Pages* (**observed** — the site is live).
+
+**The check I run before publishing (pre-publish checklist).** Before I push a change that republishes the site, I: (1) run the **link check** so no Source is broken, (2) **open it on my phone** to confirm the mobile layout, (3) run the **HTML validator**, and (4) confirm **GitHub Pages rebuilt** and the live URL loads. Only when all four pass do I treat it as published.
+
+**What I deliberately do NOT need (and why):** no database (content is static text), no backend server (GitHub Pages serves static files), no user accounts (nobody logs in), and no design patterns (a few HTML pages don't need them). Adding any of these would be complexity for show, not for the reader.
 
 ---
 
 ## Project record — Changed / Checked / Next
 
-- **Changed:** Picked my question and reader; researched 3 real job postings (Palantir FDE, Apple MLE, Optum healthcare AI) with sources, dates, responsibilities, and eligibility/gaps; compared two career directions and stated a lean; defined two brand/layout directions and a static-site plan; wrote 5 user stories; published a career research site; identified concrete LinkedIn/GitHub improvements.
-- **Checked:** All three postings opened and dated **Nov 23, 2026** — **observed**. Skill-overlap read across postings — **observed** (informal, not a formal count). Peer review of the site — **planned**.
-- **Next:** Get a classmate to open a source and flag a confusing part; log feedback as GitHub issues; build the chosen layout; apply the LinkedIn/GitHub edits.
+- **Changed (revision addressing the review):** Added a data diagram showing where the job-posting data lives, a first build slice (one small Builder page linked to one Field-Guide source), a worked example of testing a broken link, and a pre-publish checklist. (Earlier: picked my question and reader; researched 3 real job postings with sources, dates, responsibilities, and eligibility/gaps; compared two directions and stated a lean; defined two layouts; wrote 5 user stories; published the site.)
+- **Checked:** All three postings opened and dated **Nov 23, 2026** — **observed**. Site deploys on GitHub Pages — **observed**. Broken-link check, mobile view, and HTML validation — **planned** (methods now defined above). Peer review of the site — **planned**.
+- **Next:** Build the one small Builder page and link it to the Optum source; run the broken-link check; get a classmate to open a source and flag a confusing part; log feedback as GitHub issues.
