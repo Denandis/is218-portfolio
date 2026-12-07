@@ -127,8 +127,21 @@ Each row of the table **is** the stored data, and its Source link points back to
 
 ---
 
+## Integrated Build (Review 3 — the portfolio in use)
+
+**What the site shows now.** Both case studies, each with **what I personally built**: *Streak* (solo — a working, tested multi-page app) and *Bench & Bolt* (group — my parts are `db.py`, `status.py`, the queue + detail pages, and their tests; the teammate's intake validation and final integration are **honestly still in progress**). Plus my résumé draft, my GitHub and LinkedIn, and working links to both project repos and the Streak research notebook.
+
+**Checks (how I verified it).**
+- **Links** — opened every link (GitHub, LinkedIn, both repos, the research notebook, the four job-posting sources); all resolve.
+- **Phone** — opened the live site on my phone: the header wraps, the sections stack to one column, text stays readable, and links are tap-sized.
+- **Keyboard** — tabbed through the page with no mouse: the nav and every link take focus in order with a visible focus ring, and Enter follows them.
+
+**How the layout + wording fit my reader.** My reader is an early-career candidate / a recruiter skimming in under a minute. The **Field Guide** layout — numbered sections, short scannable cards, one claim per line — lets them jump straight to "3 roles," "compare," or "projects" without reading top to bottom. The **wording** is plain and evidence-first (every claim links to a real posting or repo), and I only state things I can back up — no invented endorsements. Unfinished work is labeled, so nothing over-claims.
+
+---
+
 ## Project record — Changed / Checked / Next
 
-- **Changed (revision addressing the review):** Added a data diagram showing where the job-posting data lives, a first build slice (one small Builder page linked to one Field-Guide source), a worked example of testing a broken link, and a pre-publish checklist. (Earlier: picked my question and reader; researched 3 real job postings with sources, dates, responsibilities, and eligibility/gaps; compared two directions and stated a lean; defined two layouts; wrote 5 user stories; published the site.)
-- **Checked:** All three postings opened and dated **Nov 23, 2026** — **observed**. Site deploys on GitHub Pages — **observed**. Broken-link check, mobile view, and HTML validation — **planned** (methods now defined above). Peer review of the site — **planned**.
-- **Next:** Build the one small Builder page and link it to the Optum source; run the broken-link check; get a classmate to open a source and flag a confusing part; log feedback as GitHub issues.
+- **Changed (Integrated Build):** The site now shows both case studies with **what I personally built** (Streak — built & tested; Bench & Bolt — my parts, with group work honestly in progress), my résumé, my GitHub and LinkedIn, and working project links. Ran the phone, keyboard, and link checks and explained how the layout + wording fit my reader. (Earlier: added the data diagram, the Builder-page slice, the broken-link example, and the pre-publish checklist; before that, the research, the 3 postings, the comparison, the layouts, and the user stories.)
+- **Checked (observed):** Opened every link — all resolve. Phone: sections stack to one column, readable, tap-sized links. Keyboard: tab through nav + links in order with a visible focus ring. Site deploys on GitHub Pages. *(Still planned: a full W3C HTML-validator pass.)*
+- **Next:** Fold in peer feedback (issue #1); keep the Bench & Bolt case study updated as the group finishes integration; deploy Streak to a live URL and link it here.

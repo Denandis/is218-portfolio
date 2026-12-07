@@ -178,20 +178,20 @@
 
 <section id="projects">
   <h2><span class="num">08</span>Projects &amp; case studies</h2>
-  <p class="lead">Two real IS218 projects. Status is labeled honestly — both are at the first-slice stage.</p>
+  <p class="lead">Two real IS218 projects. Status is labeled honestly — one built and tested, one a group project in progress.</p>
 
   <div class="card">
-    <strong>Streak — account-based Rock-Paper-Scissors arena</strong> &nbsp;<span class="pill planned">IN PROGRESS</span>
-    <p>A single-round browser game upgraded into a small web app: log in → play a round → the result is saved → a dashboard shows your win/loss/tie record and streak → manage your account. Planned stack: Python, Flask, SQLite, pytest. Creative experiment: an adaptive opponent, measured by comparing its win rate against a random opponent on the same set of moves.</p>
+    <strong>Streak — account-based Rock-Paper-Scissors arena</strong> &nbsp;<span class="pill observed">BUILT &amp; TESTED</span>
+    <p>My RPS game, upgraded into a working multi-page web app: a landing page → sign up (phone + password) / log in → a hub → Rock-Paper-Scissors with <strong>Easy / Medium / Hard</strong> (on Hard the rival predicts your moves) → a private history page (only your own games) → account settings → plus a bonus Tic-Tac-Toe. Stack: Python, Flask, SQLite, pytest. <strong>7 automated tests pass</strong> (wrong password, account isolation, session, and duplicate-save checks). Experiment result: the adaptive rival won <strong>45.7%</strong> of rounds vs a random opponent's <strong>30.7%</strong> against patterned play.</p>
     <p style="font-size:14px;">
-      Research notebook: <a href="https://denandis.github.io/is218-creative-project/">denandis.github.io/is218-creative-project</a> ·
+      Research notebook / SPEC: <a href="https://denandis.github.io/is218-creative-project/">denandis.github.io/is218-creative-project</a> ·
       Repo: <a href="https://github.com/denandis/is218-creative-project">github.com/denandis/is218-creative-project</a><br>
-      <em>My role:</em> solo (individual project). <em>Unfinished:</em> accounts, dashboard, and the adaptive opponent are planned, not built yet.
+      <em>My role:</em> solo — I built all of it. <em>Not yet done:</em> deploying it to a live public URL (runs locally today).
     </p>
   </div>
 
   <div class="card">
-    <strong>Bench &amp; Bolt — bike-repair request queue</strong> &nbsp;<span class="pill planned">IN PROGRESS</span>
+    <strong>Bench &amp; Bolt — bike-repair request queue</strong> &nbsp;<span class="pill planned">GROUP · IN PROGRESS</span>
     <p>A group app for a simulated bike-repair shop: staff enter a repair request → it joins a queue → the coordinator accepts / declines / completes it with honest status, and data survives a restart. Stack: Python, Flask, SQLite, pytest.</p>
     <p style="font-size:14px;">
       Repo: <a href="https://github.com/ac2928/bench-and-bolt">github.com/ac2928/bench-and-bolt</a> ·
