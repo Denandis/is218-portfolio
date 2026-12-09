@@ -138,7 +138,18 @@ Each row of the table **is** the stored data, and its Source link points back to
 
 **How the layout + wording fit my reader.** My reader is an early-career candidate / a recruiter skimming in under a minute. The **Field Guide** layout — numbered sections, short scannable cards, one claim per line — lets them jump straight to "3 roles," "compare," or "projects" without reading top to bottom. The **wording** is plain and evidence-first (every claim links to a real posting or repo), and I only state things I can back up — no invented endorsements. Unfinished work is labeled, so nothing over-claims.
 
----
+## Improve and Hand Off (Review 4)
+
+**Hand-off — anyone can open it.** The site is live on GitHub Pages: https://denandis.github.io/is218-portfolio. It includes my résumé, my real GitHub (github.com/denandis) and LinkedIn profiles, both case studies (Streak and Bench & Bolt), and links to every repo.
+
+**Reviewer task (no coaching):** "Open the Bench & Bolt case study and tell me which part of the team project I personally built."
+
+**Useful change I made from review feedback.** My teammate Aarav reviewed my portfolio and pointed out that the Bench & Bolt case study over-claimed my role — it read as if I built the database, status rules, queue and tests. GitHub shows my teammate built those. I corrected the case study to show my real contribution (the queue-dashboard mockup, and why we dropped it — it collected rider name and phone the customer agreed not to collect) and added my **PR #3** and **PR #4** review links beside it, so a reviewer can see exactly what I did and checked.
+
+**Live peer review — reviewer runs the task.**
+> _Fill in after a real classmate does the task (link their GitHub issue):_ "My reviewer **[name]** opened the case study and **[what happened — e.g., couldn't tell what I built]**. I **[the fix]**. On retry, they **[result]**." → issue **#\_\_**.
+
+**What I checked / still planned.** Checked: all links work, both case studies load, the Bench & Bolt attribution matches GitHub's commit history. Still planned: one live classmate review of the "find my contribution" task, then link their issue.
 
 ## Project record — Changed / Checked / Next
 
